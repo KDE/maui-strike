@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: maui-strike\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-11-15 20:18+0300\n"
+"PO-Revision-Date: 2026-11-23 18:05+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -288,7 +288,7 @@ msgstr "Yapı Dizini"
 #: views/widgets/ProjectConfigDialog.qml:86
 #, kde-format
 msgid "Pick a build directory or keep the default one"
-msgstr "Bir yapı dizini seç veya öntanımlıyı tut"
+msgstr "Bir yapı dizini seç veya varsayılanı tut"
 
 #: views/widgets/ProjectConfigDialog.qml:94
 #, kde-format
