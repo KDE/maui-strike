@@ -1,19 +1,20 @@
 # SPDX-FileCopyrightText: 2021 Alois Spitzbart <spitz234@hotmail.com>
 # SPDX-FileCopyrightText: 2021, 2023 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: strike\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2023-05-28 10:40+0200\n"
-"Last-Translator: Frederik Schwarzer <schwarzer@kde.org>\n"
+"PO-Revision-Date: 2026-12-15 21:06+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 23.07.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -66,16 +67,13 @@ msgid "Unsaved files"
 msgstr "Ungespeicherte Dateien"
 
 #: main.qml:181
-#, fuzzy, kde-format
-#| msgid ""
-#| "You have unsaved files. You can go back and save them or choose to "
-#| "discard all changes and exit."
+#, kde-format
 msgid ""
 "You have unsaved files. Do you want to go back and save them or discard all "
 "changes and exit?"
 msgstr ""
-"Sie haben nicht gespeicherte Dateien. Sie können zurückgehen und sie "
-"speichern oder alle Änderungen verwerfen und die Anwendung beenden."
+"Sie haben ungespeicherte Dateien. Möchten Sie zurückgehen und sie speichern "
+"oder alle Änderungen verwerfen und die Anwendung beenden?"
 
 #: main.qml:294
 #, kde-format
@@ -253,17 +251,17 @@ msgstr "Schließen"
 #: views/widgets/OutputPanel.qml:42
 #, kde-format
 msgid "Terminal"
-msgstr ""
+msgstr "Terminal"
 
 #: views/widgets/OutputPanel.qml:49
 #, kde-format
 msgid "Output"
-msgstr ""
+msgstr "Ausgabe"
 
 #: views/widgets/OutputPanel.qml:56
 #, kde-format
 msgid "Git"
-msgstr ""
+msgstr "Git"
 
 #: views/widgets/ProjectConfigDialog.qml:20
 #, kde-format
@@ -294,7 +292,7 @@ msgstr "Einen Build-Ordner auswählen oder Standardordner beibehalten"
 #: views/widgets/ProjectConfigDialog.qml:94
 #, kde-format
 msgid "Directory path where the project will be build"
-msgstr ""
+msgstr "Pfad zum Ordner, in dem das Projekt erstellt wird"
 
 #: views/widgets/ProjectConfigDialog.qml:131
 #, kde-format
@@ -357,16 +355,13 @@ msgid "Style"
 msgstr "Stil"
 
 #: views/widgets/SettingsDialog.qml:67
-#, fuzzy, kde-format
-#| msgid ""
-#| "Configure the style of the syntax highlighting. This configuration in not "
-#| "applied for rich text formats"
+#, kde-format
 msgid ""
 "Configure the style of the syntax highlighting. This configuration is not "
 "applied for rich text formats"
 msgstr ""
-"Stil der Syntaxhervorhebung einrichten. Diese Einstellungen werden nicht für "
-"Rich-Textformate angewendet"
+"Den Stil der Syntaxhervorhebung einrichten. Diese Einstellungen werden nicht "
+"bei Rich-Text-Formaten angewendet"
 
 #: views/widgets/SettingsDialog.qml:72
 #, kde-format
@@ -399,10 +394,9 @@ msgid "Configure the look and feel of the text editor."
 msgstr "Richten Sie das Erscheinungsbild des Editors ein."
 
 #: views/widgets/SettingsDialog.qml:145
-#, fuzzy, kde-format
-#| msgid "Build"
+#, kde-format
 msgid "Builder"
-msgstr "Erstellen"
+msgstr "Builder"
 
 #: views/widgets/SettingsDialog.qml:146
 #, kde-format
@@ -427,19 +421,16 @@ msgstr "Extras"
 #: views/widgets/SettingsDialog.qml:170
 #, kde-format
 msgid "More tools."
-msgstr "Weitere Programme."
+msgstr "Weitere Werkzeuge."
 
 #: views/widgets/SettingsDialog.qml:189
-#, fuzzy, kde-format
-#| msgid ""
-#| "Configure the style of the syntax highliting. This configuration in not "
-#| "applied for rich text formats"
+#, kde-format
 msgid ""
 "Configure the style of the syntax highliting. This configuration is not "
 "applied for rich text formats"
 msgstr ""
-"Stil der Syntaxhervorhebung einrichten. Diese Einstellungen werden nicht für "
-"Rich-Textformate angewendet"
+"Den Stil der Syntaxhervorhebung einrichten. Diese Einstellungen werden nicht "
+"bei Rich-Text-Formaten angewendet"
 
 #: views/widgets/SettingsDialog.qml:193
 #, kde-format
